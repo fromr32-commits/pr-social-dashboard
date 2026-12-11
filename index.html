@@ -1,1 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>PR.social Task Dashboard</title>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 20px;
+      background: #101827;
+      color: #fff;
+      font-family: Arial, sans-serif;
+    }
+    header, .card {
+      background: #1d2b42;
+      padding: 20px;
+      border-radius: 12px;
+      margin-bottom: 18px;
+    }
+    h1 { color: #55d6a5; font-size: 25px; }
+    .stat {
+      display: flex;
+      justify-content: space-between;
+      padding: 13px 0;
+      border-bottom: 1px solid #53647b;
+    }
+    .status { color: #55d6a5; }
+    .note { color: #b7c5d8; line-height: 1.5; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>PR.social Dashboard</h1>
+    <p>Task Management Panel</p>
+    <p class="status">Account: Not Connected</p>
+  </header>
 
+  <section class="card">
+    <h2>Task Statistics</h2>
+    <div class="stat"><span>Available Tasks</span><strong>--</strong></div>
+    <div class="stat"><span>Pending Tasks</span><strong>--</strong></div>
+    <div class="stat"><span>Completed Tasks</span><strong>--</strong></div>
+  </section>
+
+  <section class="card">
+    <h2>Account Connection</h2>
+    <p class="note">Secure PR.social API integration is not configured yet.</p>
+    <p class="note">Never enter your API key on this public webpage. API credentials must be stored on a secure server.</p>
+  </section>
+
+  <section class="card">
+    <h2>Task Status</h2>
+    <p class="note">Tasks and their statuses will appear here after the official PR.social API is connected.</p>
+  </section>
+</body>
+</html>
